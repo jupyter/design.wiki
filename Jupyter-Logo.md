@@ -1,4 +1,42 @@
-This is a wiki page for on the design of a logo for Jupyter.
+This page contains the design brief and background research for a new logo for Project Jupyter
 
-# Introduction
+# Design brief
+
+### What is Project Jupyter?
+
+Project Jupyter is a set of open source software projects that form the building blocks for interactive and exploratory computing that is reproducible and multi-language. The main application offered by Jupyter is the Jupyter Notebook, a web-based interactive computing platform that allows users to author documents that combine live code, equations, narrative text, interactive dashboard and other rich media. These documents provide a complete record of a computation and can be shared with others using email, Dropbox, version control systems (git/GitHub) and [nbviewer](http://nbviewer.ipython.org).
+
+The Jupyter Notebook is being used in all areas of academic (UC Berkeley, Stanford, UW, NYU, Cal Poly, etc.) and government (NASA JPL, KBase) research as well as industry (IBM, Facebook, Microsoft, Bloomberg, JP Morgan, WhatsApp, Quantopian, GraphLab, Enthought, Continuum, etc.). Because the architecture and building blocks of Jupyter are open, they are being used to build numerous other commercial and non-profit products and services.
+
+### Where does the name come from?
+
+The name has its origins in a few different places.
+
+First, the names comes from the planet Jupiter. We wanted to pick a name that had evoked science.
+
+Second, the core programming languages supported by Jupyter are Julia, Python and R. While the name Jupyter is not a direct acronym for these languages, it nods its head in those directions. In particular, the "y" in the middle of Jupyter was chosen to honor our Python heritage.
+
+Third, Galileo was the first person to discover the moons of Jupiter. His publication on the moons of Jupiter is an early example of research that includes the underlying data in the publication. This is one of the core ideas and requirements for scientific reproducibility. Reproducibility is one of the main focuses of our project.
+
+Here is a short article on Authorea about Galileo's work: [Science was always meant to be open](https://authorea.com/users/3/articles/6316/_show_article)
+
+Forth, 
+
+### Who is the target audience for Jupyter?
+
+### In what contexts will the logo be used?
+
+### Suggestions for colors?
+
+### What are some of our favorite logos?
+
+https://github.com/
+
+### What features does the logo need to have?
+
+* Looks good in color or black and white.
+* We probably need both a graphical logo and a word mark that goes with it. In some contexts we will use both and in others, just the logo or word mark.
+* Looks good at small scales.
+
+# Background research
 
