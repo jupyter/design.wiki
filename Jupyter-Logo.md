@@ -22,7 +22,7 @@ http://homepages.wmich.edu/~mcgrew/Siderius.pdf
 
 Here is a short article on Authorea about Galileo's work: [Science was always meant to be open](https://authorea.com/users/3/articles/6316/_show_article)
 
-Forth, 
+Fourth, 
 
 ### Who is the target audience for Jupyter?
 
