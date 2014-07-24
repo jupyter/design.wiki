@@ -47,3 +47,4 @@ We are trying to learn as much about design as possible. The following are some 
 * [Don't Make Me Think, Revisited](http://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515) by Steve Krug.
 * [Design for Hackers](http://www.amazon.com/Design-Hackers-Reverse-Engineering-Beauty/dp/1119998956) by David Kadavy.
 * [The role of visual complexity and prototypicality regarding first impression of websites: Working towards understanding aesthetic judgments](http://research.google.com/pubs/pub38315.html) by Google Research.
+* [Lean UX](http://www.leanuxbook.com/) by Jeff Gothelf  and Josh Seiden  (O'Reilly)
