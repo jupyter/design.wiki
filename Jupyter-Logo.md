@@ -28,11 +28,23 @@ Forth,
 
 ### In what contexts will the logo be used?
 
-### Suggestions for colors?
+### Descriptive words that summarize our design preferences
 
-### What are some of our favorite logos?
+* Informed
+* Intelligent
+* Clean and simple
+* Understated
+* Inclusive
+* Journalistic
+* Reliable
+* Enjoyable
+* Professional, but not overly serious
 
-https://github.com/
+### What existing sites have logos, design and colors we like?
+
+Please describe what we like about each entry.
+
+* [GitHub](https://github.com/). Simple, conservative, excellent visual hierarchy, Octocat logo is extremely versatile.
 
 ### What features does the logo need to have?
 
