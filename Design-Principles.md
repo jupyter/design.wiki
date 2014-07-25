@@ -92,3 +92,19 @@ We are trying to learn as much about design as possible. The following are some 
   - Use the "Learn More" pattern to direct users to the next steps.
 * The home page must also answer the "where do I start" question.
 * Most arguments about usability are a waste of time. Do usability testing instead.
+* Things that diminish a goodwill:
+  - Hiding information that they want.
+  - Punishing them for not doing things your way.
+  - Asking them for information you don't really need.
+  - Shucking and jiving them.
+  - Putting sizzle and marketing in their way.
+  - An amateurish looking site.
+* Things that increase goodwill:
+  - Know the main things that people want to do on your site and make them obvious and easy.
+  - Tell users what they want to know.
+  - Save users steps wherever you can.
+  - Put effort into it.
+  - Know what questions I'm likely to have, and answer them.
+  - Provide me with creature comforts.
+  - Make it easy to recover from errors.
+  - When in doubt, apologize.
