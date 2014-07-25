@@ -47,7 +47,7 @@ Please describe what we like about each entry.
 * [GitHub](https://github.com/). Simple, conservative, excellent visual hierarchy, Octocat logo is extremely versatile.
 * [Airbnb](https://www.airbnb.com/). While I don't think their overall branding look matches our software and focus, I do like the simplicity and clarity of their new logo with the lowercase sans-serif "airbnb" to match.
 * [Square](https://squareup.com/). Square really pays attention to design. While their logo is essential abstract, it closely matches their physical product (credit card scanner). Their home page is clean and simple and creates a very effective visual hierarchy and organization thorough subtle effects of white space of typographic changes. A nice example of how a single font (custom designed for Square) can span an entire site.
-* [538]().
+* [538](http://fivethirtyeight.com/). So many news sites these days are an explosion of visual noise. 538 uses great restraint and keeps a very clean design where content is in the forefront. One of my favorites for the extremely clear visual hierarchy and organization. I like the bold and colorful fox icon paired with the "FiveThirtyEight" in Atlas Groteque Web, which is amazingly used throughout their website. Fairly modern, but with some nods to traditonal journalism in the black and white emphasis.
 * [New York Times]().
 * [Economist]().
 ### What features does the logo need to have?
