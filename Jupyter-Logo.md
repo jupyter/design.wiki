@@ -12,21 +12,26 @@ The Jupyter Notebook is being used in all areas of academic (UC Berkeley, Stanfo
 
 The name has its origins in a few different places.
 
-First, the names comes from the planet Jupiter. We wanted to pick a name that had evoked science.
+First, the names comes from the planet Jupiter. We wanted to pick a name that evoked the traditions and ideas of science.
 
-Second, the core programming languages supported by Jupyter are Julia, Python and R. While the name Jupyter is not a direct acronym for these languages, it nods its head in those directions. In particular, the "y" in the middle of Jupyter was chosen to honor our Python heritage.
+Second, the core programming languages supported by Jupyter are Julia, Python and R. While the name Jupyter is not a direct acronym for these languages, it nods its head in those directions. In particular, the "y" in the middle of Jupyter was chosen to honor our Python heritage. See the logos of these languages in the languages folder of this repo.
 
-Third, Galileo was the first person to discover the moons of Jupiter. His publication on the moons of Jupiter is an early example of research that includes the underlying data in the publication. This is one of the core ideas and requirements for scientific reproducibility. Reproducibility is one of the main focuses of our project. Here is a PDF of Siderius Nuncius:
+Third, Galileo was the first person to discover the moons of Jupiter. His publication on the moons of Jupiter is an early example of research that includes the underlying data in the publication. This is one of the core ideas and requirements for scientific reproducibility. Reproducibility is one of the main focuses of our project.
 
-http://homepages.wmich.edu/~mcgrew/Siderius.pdf
-
-Here is a short article on Authorea about Galileo's work: [Science was always meant to be open](https://authorea.com/users/3/articles/6316/_show_article)
-
-Fourth, 
+* Here is a PDF of [Siderius Nuncius](http://homepages.wmich.edu/~mcgrew/Siderius.pdf).
+* Here is a short article on Authorea about Galileo's work: [Science was always meant to be open](https://authorea.com/users/3/articles/6316/_show_article)
 
 ### Who is the target audience for Jupyter?
 
+General computing and tech audience, as broadly defined as possible. This would extend from students as young as high school who are learning to program all the way up to the most advanced scientists and engineers in the world.
+
 ### In what contexts will the logo be used?
+
+* Primarily on our web pages and web applications.
+* On stickers and other promotional materials. Our existing IPython stickers have been extremely popular and lots of people will put Jupyter stickers on their laptops and phones.
+* In our many conference and workshop talks and tutorials.
+* Less important, but eventually probably on business card.
+* On third party products and services that integrate with our architecture.
 
 ### Descriptive words that summarize our design preferences
 
@@ -39,6 +44,7 @@ Fourth,
 * Reliable
 * Enjoyable
 * Professional, but not overly serious
+* Classic but modern. We probably will end up using san-serif fonts, but there is a strong tradition of serif fonts in science and mathematics.
 
 ### What existing sites have logos, design and colors we like?
 
@@ -52,7 +58,6 @@ Please describe what we like about each entry.
 * [Economist](http://www.economist.com/). I am not too thrilled about their online design, but the design of their print magazine is really nice. An excellent example of visual design effectively paired with top-notch content. This is another example of written narrative that has clean modern design to go with it.
 * [Twitter](https://twitter.com/). The combination of the name "Twitter" with the clean, simple bird icon is brilliant. Those two things are such a strong brand statement that they are able to understate so many other design aspects. I love how their page design really emphasizes user generated content.
 * Nike and Apple. Some of the most powerful branding, logo and design work on the planet. I am not at all suggesting our design be Apple or Nike-like in any way. But it is notable how effective their logos are at enforcing, representing and propagating their brands, even in contexts where no text or explanation is shown.
-
 
 ### What features does the logo need to have?
 
