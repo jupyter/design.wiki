@@ -49,7 +49,9 @@ Please describe what we like about each entry.
 * [Square](https://squareup.com/). Square really pays attention to design. While their logo is essential abstract, it closely matches their physical product (credit card scanner). Their home page is clean and simple and creates a very effective visual hierarchy and organization thorough subtle effects of white space of typographic changes. A nice example of how a single font (custom designed for Square) can span an entire site.
 * [538](http://fivethirtyeight.com/). So many news sites these days are an explosion of visual noise. 538 uses great restraint and keeps a very clean design where content is in the forefront. One of my favorites for the extremely clear visual hierarchy and organization. I like the bold and colorful fox icon paired with the "FiveThirtyEight" in Atlas Groteque Web, which is amazingly used throughout their website. Fairly modern, but with some nods to traditonal journalism in the black and white emphasis.
 * [New York Times](http://www.nytimes.com/). I don't like everything about the NY Times website, but there is a lot I do like. Excellent typography - most of the home page is done with two main fonts (Georgia and NYT Cheltenham) with subtle typographical variations to create structure. Their visual hierarchy is clear, but not rigid. The overall design creates a feeling of solidity and trust. Their data visualization work is absolutely spectacular ([examples](http://www.nytimes.com/newsgraphics/2013/12/30/year-in-interactive-storytelling/#dataviz) from 2013)
-* [Economist]().
+* [Economist](http://www.economist.com/). I am not too thrilled about their online design, but the design of their print magazine is really nice. An excellent example of visual design effectively paired with top-notch content. This is another example of written narrative that has clean modern design to go with it.
+
+
 ### What features does the logo need to have?
 
 * Looks good in color or black and white.
