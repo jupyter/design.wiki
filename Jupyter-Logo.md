@@ -64,5 +64,7 @@ Please describe what we like about each entry.
 * Looks good in color or black and white.
 * We probably need both a graphical logo and a word mark that goes with it. In some contexts we will use both and in others, just the logo or word mark.
 * Looks good at small scales.
+* (Matthias) Do we want the logo to play nice with others with an area were we can come and "plug" another logo.  Indeed Jupyter will be use in conjunction with other language, like have Jupyter+Julia Jupyter+Haskell ..etc ?
+
 
 # Background research
