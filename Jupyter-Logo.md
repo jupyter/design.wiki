@@ -69,3 +69,4 @@ Please describe what we like about each entry.
 
 # Background research
 http://en.wikipedia.org/wiki/Sidereus_Nuncius
+Web Logo Design Trends: http://mashable.com/2010/09/28/web-logo-design-trends/
