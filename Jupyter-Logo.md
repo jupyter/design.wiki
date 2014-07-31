@@ -58,6 +58,7 @@ Please describe what we like about each entry.
 * [Economist](http://www.economist.com/). I am not too thrilled about their online design, but the design of their print magazine is really nice. An excellent example of visual design effectively paired with top-notch content. This is another example of written narrative that has clean modern design to go with it.
 * [Twitter](https://twitter.com/). The combination of the name "Twitter" with the clean, simple bird icon is brilliant. Those two things are such a strong brand statement that they are able to understate so many other design aspects. I love how their page design really emphasizes user generated content.
 * Nike and Apple. Some of the most powerful branding, logo and design work on the planet. I am not at all suggesting our design be Apple or Nike-like in any way. But it is notable how effective their logos are at enforcing, representing and propagating their brands, even in contexts where no text or explanation is shown.
+* I (Matthias) like the [scikit-image](http://scikit-image.org/) one, it is relatively simple in the form and convey a strong characteristic colorscheme. The [scipy logo](http://scipy.org/) general form is keept, but you tend to forget it as the snake isn't as visible. I also feel like the two part with the different color act as a jigsaw puzzle, which seem to show that scikit-image is 'pluggable'
 
 ### What features does the logo need to have?
 
