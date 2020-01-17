@@ -8,7 +8,7 @@ Project Jupyter is a set of open source software projects that form the building
 
 The Jupyter Notebook is being used in all areas of academic (UC Berkeley, Stanford, UW, NYU, Cal Poly, etc.) and government (NASA JPL, KBase) research as well as industry (IBM, Facebook, Microsoft, Bloomberg, JP Morgan, WhatsApp, Quantopian, GraphLab, Enthought, Continuum, etc.). Because the architecture and building blocks of Jupyter are open, they are being used to build numerous other commercial and non-profit products and services.
 
-### Where does the name come from?
+### Where does the Jupyter name come from?
 
 The name has its origins in a few different places.
 
