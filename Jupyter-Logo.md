@@ -18,8 +18,10 @@ Second, the core programming languages supported by Jupyter are Julia, Python an
 
 Third, Galileo was the first person to discover the moons of Jupiter. His publication on the moons of Jupiter is an early example of research that includes the underlying data in the publication. This is one of the core ideas and requirements for scientific reproducibility. Reproducibility is one of the main focuses of our project.
 
-* Here is a PDF of [Siderius Nuncius](https://digital.libraries.ou.edu/histsci/books/1466.pdf).
 * Here is a short article on Authorea about Galileo's work: [Science was always meant to be open](https://authorea.com/users/3/articles/6316/_show_article)
+* Here is a PDF of [Siderius Nuncius](https://digital.libraries.ou.edu/histsci/books/1466.pdf).
+
+![Siderius Nuncius](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Houghton_IC6.G1333.610s_-_Sidereus_nuncius.jpg/164px-Houghton_IC6.G1333.610s_-_Sidereus_nuncius.jpg)
 
 ### Who is the target audience for Jupyter?
 
